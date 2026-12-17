@@ -15,3 +15,19 @@ Branch / Department: Data Science / First Year (Division F)
 Academic Year: 2026-2027
 
 GitHub: https://github.com/runjaljadhav07/Programming-for-problem-solving-.git
+
+📁 Repository Structure
+
+* assignment1_a.c - Syntax error fix (missing ; and &)
+* assignment1_b.c - Logical error fix (= vs ==)
+* assignment1_c.c - Infinite loop fix (count++ → count--)
+* assignment2.c - Basic File I/O (Write & Read)
+* assignment3.c - Multiple Student Records Handling via Loops
+* assignment5.c - AI-commented version of Assignment 3
+
+▶️ How to Run
+
+Compile and run a C program using a C compiler.
+
+gcc assignment2.c -o assignment2
+./assignment2
