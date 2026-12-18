@@ -1,8 +1,8 @@
-💻 Programming Through Problem Solving - Self Learning Module
+# 💻  Programming Through Problem Solving - Self Learning Module
 
 Welcome to my repository for the Programming Through Problem Solving (PPS) coursework! This repository contains C programs covering file handling, AI-assisted debugging, and version control workflows.
 
-👩🏻‍🎓 Student Details
+## 👩🏻‍🎓 Student Details
 
 Student Name: Runjal Jadhav
 
@@ -16,7 +16,7 @@ Academic Year: 2026-2027
 
 GitHub: https://github.com/runjaljadhav07/Programming-for-problem-solving-.git
 
-📁 Repository Structure
+## 📁 Repository Structure
 
 * assignment1_a.c - Syntax error fix (missing ; and &)
 * assignment1_b.c - Logical error fix (= vs ==)
@@ -25,7 +25,7 @@ GitHub: https://github.com/runjaljadhav07/Programming-for-problem-solving-.git
 * assignment3.c - Multiple Student Records Handling via Loops
 * assignment5.c - AI-commented version of Assignment 3
 
-▶️ How to Run
+## ▶️ How to Run
 
 Compile and run a C program using a C compiler.
 
