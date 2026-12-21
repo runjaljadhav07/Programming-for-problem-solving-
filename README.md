@@ -1,6 +1,6 @@
 # 💻  Programming For Problem Solving - Self Learning Module
 
-Welcome to my repository for the Programming Through Problem Solving (PPS) coursework! This repository contains C programs covering file handling, AI-assisted debugging, and version control workflows.
+Welcome to my repository for the Programming For Problem Solving (PPS) coursework! This repository contains C programs covering file handling, AI-assisted debugging, and version control workflows.
 
 ## 👩🏻‍🎓 Student Details
 
@@ -8,7 +8,7 @@ Student Name: Runjal Jadhav
 
 Roll Number : 23
 
-Course Name: Programming Through Problem Solving (PPS)
+Course Name: Programming For Problem Solving (PPS)
 
 Branch / Department: Data Science / First Year (Division F)
 
